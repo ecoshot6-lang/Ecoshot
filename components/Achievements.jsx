@@ -62,12 +62,12 @@ export default function Achievements() {
   const achievements = [
     {
       label: "Market-Friendliness",
-      value: "XX%",
+      value: "90%",
       description: "Based on product evaluation",
     },
     {
       label: "Effectiveness Rate",
-      value: "XX%",
+      value: "70%",
       description: "Observed improvement",
     },
   ];
