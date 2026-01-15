@@ -634,7 +634,7 @@ export default function ContactForm() {
                     style={{ transitionDelay: "800ms" }}
                   >
                     <FloatingInput
-                      label="Quantity (e.g., 2 bottles, 1 liter)"
+                      label="Quantity (e.g., 1,2 or 10 ml)"
                       name="quantity"
                       value={formData.quantity}
                       onChange={handleChange}
